@@ -1,29 +1,30 @@
-
-
-
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
 	output: "export",
+	trailingSlash: true,
 	images: {
 		unoptimized: true,
 		remotePatterns: [
 			{
 				protocol: "https",
 				hostname: "res.cloudinary.com",
-				pathname: "/**", // Allows all image paths from this specific domain
-			}, {
+				pathname: "/**",
+			},
+			{
 				protocol: "https",
 				hostname: "i.pravatar.cc",
-				pathname: "/**", // Allows all image paths from this specific domain
-			}, {
+				pathname: "/**",
+			},
+			{
 				protocol: "https",
 				hostname: "i.ibb.co.com",
-				pathname: "/**", // Allows all image paths from this specific domain
-			}, {
+				pathname: "/**",
+			},
+			{
 				protocol: "https",
 				hostname: "images.unsplash.com",
-				pathname: "/**", // Allows all image paths from this specific domain
+				pathname: "/**",
 			},
 		],
 	},
