@@ -4,6 +4,7 @@ import "./globals.css";
 import { TopNav } from "@/components/layout/TopNav";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingSocials } from "@/components/common/FloatingSocials";
+const FAVICON_SOURCE = "/ainativeglobal-favicon.png";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -35,6 +36,18 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "AiNativeGlobal Team" }],
   creator: "AiNativeGlobal",
+  icons: {
+    icon: [
+      { url: "/ainativeGlobal_favicon.webp", type: "image/webp" },
+      {
+        url: "/ainativeGlobal_favicon.webp",
+        sizes: "32x32",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/ainativeGlobal_favicon.webp",
+    apple: "/ainativeGlobal_favicon.webp",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
